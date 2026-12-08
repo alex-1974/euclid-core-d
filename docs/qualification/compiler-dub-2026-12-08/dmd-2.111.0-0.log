@@ -1,0 +1,6 @@
+             Generating test runner configuration 'euclid-core-d-test-library' for 'library' (library).
+    Starting Performing "unittest" build using dmd-2.111.0 for x86_64.
+    Building euclid-core-d ~master: building configuration [euclid-core-d-test-library]
+     Linking euclid-core-d-test-library
+     Running euclid-core-d-test-library 
+5 modules passed unittests

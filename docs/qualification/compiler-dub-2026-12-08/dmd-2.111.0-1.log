@@ -1,0 +1,5 @@
+    Starting Performing "debug" build using dmd-2.111.0 for x86_64.
+    Building euclid-core-d ~master: building configuration [library]
+    Building euclid-core-d-consumer-test ~master: building configuration [application]
+     Linking euclid-core-d-consumer-test
+     Running .dub/consumer/euclid-core-d-consumer-test 
